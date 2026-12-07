@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Keeper's Lantern — a point-and-click tale</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="game">
+  <header id="topbar">
+    <h1>The Keeper's Lantern</h1>
+    <p id="progress">A stormy night. Someone out there needs the light.</p>
+  </header>
+
+  <div id="stage">
+    <canvas id="scene" width="1280" height="720"></canvas>
+    <div id="cursor-label">Look</div>
+    <div id="title-card">
+      <h2>The Keeper's Lantern</h2>
+      <p>A point-and-click tale of one stormy night.</p>
+      <p>Mira keeps her grandfather's lighthouse. Tonight a fishing boat is lost
+      in the storm — and the great lantern's wick is dry.</p>
+      <p><strong>Click to begin.</strong> Hover the glowing outlines to see what
+      answers back. Click an inventory item, then click the world, to use it.</p>
+    </div>
+  </div>
+
+  <section id="dialogue" class="empty" aria-live="polite">
+    <div id="dialogue-who">Mira</div>
+    <p id="dialogue-text">A stormy night. Someone out there needs the light.</p>
+    <div id="dialogue-hint">Click the glowing outlines to explore.</div>
+  </section>
+
+  <section id="inventory-bar" aria-label="Inventory">
+    <span id="inventory-label">Inventory</span>
+    <div id="inventory"></div>
+  </section>
+
+  <footer id="foot">
+    <p>Original story, art and music by the maker. Follow the warm glow and the brass tags.
+    The radio remembers. The light is a promise.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
